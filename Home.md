@@ -4,7 +4,7 @@ Projekt k predmetu PB138
 Masarykova Univerzita, fakulta informatiky
 
 ## Vývojári projektu:
-Martin Balucha
+Martin Balucha`<br>`
 Peter Holodňák
 Michal Stolárik
 
