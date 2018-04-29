@@ -10,9 +10,9 @@ Peter Holodňák
 Michal Stolárik
 
 ## Rozdelenie úloh
-Michal Stolárik - Návrh aplikácie a dátového modelu
-Martin Balucha - Evidencia príjmov/výdajov, ukladanie dát
-Peter Holodňák - Spracovanie dát, export dát do PDF
+Michal Stolárik - Návrh aplikácie a dátového modelu  
+Martin Balucha - Evidencia príjmov/výdajov, ukladanie dát  
+Peter Holodňák - Spracovanie dát, export dát do PDF  
 
 ## Zadávateľ projektu:
 Mgr. Luděk Bártek, Ph.D.
